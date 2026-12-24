@@ -40,7 +40,7 @@ window.MERAKI_LANG = function () {
   return 'en';
 };
 </script>
-<script src="/assets/i18n.tickets.js?v=6"></script>
+<script src="/assets/i18n.tickets.js?v=7"></script>
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <meta property="og:title" data-i18n-meta="meta.ogtitle" content="Tickets · Meraki Inspirations · 16 and 17 April 2027">
 <meta property="og:description" data-i18n-meta="meta.ogdesc" content="Two nights only at Pirouette Horsecenter, Bergschenhoek. Dinner, show and afterparty. Tickets from €242 incl. VAT.">
@@ -225,7 +225,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </div>
 
-<!-- TICKETS — three steps: pick night, pick seats and pay, where you are headed -->
+<!-- TICKETS: two steps. 1: the CM shop, one checkout for both nights. 2: where you are headed. -->
 <section class="section prize" id="tickets">
   <div class="wrap" style="max-width:72rem">
     <div class="intro rv" style="text-align:center;margin:0 auto 2.2rem">
@@ -244,45 +244,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="bstep rv">
       <div class="n">1</div>
       <div class="body">
-        <h3 data-i18n="steps.s1.h">Pick your night</h3>
-        <div class="nights grid2" role="tablist" aria-label="Choose your night">
-          <button type="button" role="tab" data-pane="shop-fri" aria-selected="true"><span class="day" data-i18n="steps.friday">Friday</span><span class="date" data-i18n="steps.date_fri">16 April 2027</span></button>
-          <button type="button" role="tab" data-pane="shop-sat" aria-selected="false"><span class="day" data-i18n="steps.saturday">Saturday</span><span class="date" data-i18n="steps.date_sat">17 April 2027</span></button>
+        <h3 data-i18n="steps.s2.h">Pick your night and seats</h3>
+        <!-- One CM shop sells Friday 16 and Saturday 17 April in one checkout (client, Dec 2026),
+             so there is no night picker on this page any more. -->
+        <div class="shop-frame">
+          <div class="pane" id="shop">
+            <iframe src="https://sales.ticketing.cm.com/meraki-inspirations" title="Buy tickets for 16 and 17 April 2027" loading="lazy" allow="payment"></iframe>
+          </div>
+          <div class="shop-foot"><i data-lucide="shield-check"></i> <span data-i18n="steps.secure">Secure checkout by CM</span> <a href="https://sales.ticketing.cm.com/meraki-inspirations" target="_blank" rel="noopener" data-shop-link data-i18n="steps.fullshop">Open in a new tab</a></div>
         </div>
       </div>
     </div>
 
     <div class="bstep rv rv1">
       <div class="n">2</div>
-      <div class="body">
-        <h3 data-i18n="steps.s2.h">Pick your seats and pay</h3>
-        <div class="shop-frame">
-          <!-- SHOPS NOT OPEN YET. When the CM links for 16 and 17 April are in:
-               1. remove class "is-soon" from both panes and delete the .shop-soon blocks
-               2. Friday pane:   <iframe src="https://sales.ticketing.cm.com/FRIDAY-SLUG" title="Buy tickets for Friday 16 April" loading="eager"></iframe>
-               3. Saturday pane: <iframe data-src="https://sales.ticketing.cm.com/SATURDAY-SLUG" title="Buy tickets for Saturday 17 April"></iframe>
-               4. optional: add the "Prefer the full shop?" link back into .shop-foot -->
-          <div class="pane is-soon" id="shop-fri">
-            <div class="shop-soon">
-              <div class="ic"><i data-lucide="ticket"></i></div>
-              <h4 data-i18n="steps.soon.h">Ticket sales open soon</h4>
-              <p data-i18n="steps.soon.fri">Tickets for Friday 16 April go on sale right here, very soon. Follow us on <a href="https://www.instagram.com/meraki_horse_show/" target="_blank" rel="noopener">Instagram</a> to be the first to know.</p>
-            </div>
-          </div>
-          <div class="pane is-soon" id="shop-sat" hidden>
-            <div class="shop-soon">
-              <div class="ic"><i data-lucide="ticket"></i></div>
-              <h4 data-i18n="steps.soon.h">Ticket sales open soon</h4>
-              <p data-i18n="steps.soon.sat">Tickets for Saturday 17 April go on sale right here, very soon. Follow us on <a href="https://www.instagram.com/meraki_horse_show/" target="_blank" rel="noopener">Instagram</a> to be the first to know.</p>
-            </div>
-          </div>
-          <div class="shop-foot"><i data-lucide="shield-check"></i> <span data-i18n="steps.secure">Secure checkout by CM</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="bstep rv rv2">
-      <div class="n">3</div>
       <div class="body">
         <h3 data-i18n="steps.s3.h">Where you are headed</h3>
         <p style="color:var(--mist);font-size:1.02rem;margin:.4rem 0 1rem" data-i18n="steps.s3.p">Pirouette Horsecenter, Bosweg 12, 2661 GT Bergschenhoek. In the Lage Bergse Bos, on the edge of Rotterdam. Parking information follows soon.</p>
@@ -397,6 +372,24 @@ window.merakiPurchases = [
      {name:'Margot', qty:2, tier:'VIP Seat',     night:'Friday 16 April'},
      {name:'Thomas', qty:6, tier:"Chef's Table", night:'Saturday 17 April'}, */
 ];
+</script>
+
+<script>
+/* Checkout start for the Meta Pixel, now that one CM shop sells both nights (no night tabs).
+   A click inside the shop moves focus into its iframe, so this window blurs: that first
+   click counts once as InitiateCheckout, and so does opening the shop in a new tab.
+   fbq only exists after the visitor accepted cookies, so this stays consent-gated. */
+(function () {
+  var shop = document.querySelector('.shop-frame iframe');
+  if (!shop) return;
+  var done = false;
+  var track = function () { if (!done && window.fbq) { fbq('track', 'InitiateCheckout'); done = true; } };
+  window.addEventListener('blur', function () {
+    setTimeout(function () { if (document.activeElement === shop) track(); }, 0);
+  });
+  var link = document.querySelector('[data-shop-link]');
+  if (link) link.addEventListener('click', track);
+})();
 </script>
 
 <script src="/assets/meraki.js?v=6" defer></script>

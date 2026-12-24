@@ -4,6 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<!-- The CM shop runs in a frame on /tickets. When CM sends the buyer here inside that frame,
+     show this page full screen instead, and stop this framed copy before any tracking runs,
+     so the purchase is counted once, by the full page. -->
+<script>
+if (window.top !== window.self) {
+  try { window.top.location.replace(window.location.href); window.stop(); } catch (e) {}
+}
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
