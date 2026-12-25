@@ -2,17 +2,17 @@
    English is the base and lives in the HTML; these dictionaries override [data-i18n] keys.
    Values are set as innerHTML (so &amp; and inline tags are kept).
    Edition: Pirouette Horsecenter, Bergschenhoek, Friday 16 and Saturday 17 April 2027.
-   Prices: incl. VAT shown big (NL consumer pricing rule), excl. VAT small (€242 / €200 per person,
-   €1.452 / €1.200 per table of six).
+   Prices: excl. VAT shown big, incl. VAT on the line below (client's wish, 25 Dec 2026): €200 / €242
+   per person, €1.200 / €1.452 per table of six.
    Humanized, no dashes as punctuation. Proper nouns kept: Meraki Inspirations, Pirouette
    Horsecenter, Lage Bergse Bos, tier names (Chef's Table / VIP Seat). Client to review, French especially. */
 window.MERAKI_I18N = {
   fr: {
     /* meta */
     'meta.title': 'Billets · Meraki Inspirations · 16 et 17 avril 2027, Pirouette Horsecenter',
-    'meta.desc': 'Billets dès €242 TVA incluse. Meraki Inspirations se joue au Pirouette Horsecenter à Bergschenhoek les 16 et 17 avril 2027, deux soirées uniquement. Dîner, spectacle et afterparty. Choisissez votre soirée et réservez vos places.',
+    'meta.desc': 'Billets dès €200 hors TVA (€242 TVA incluse). Meraki Inspirations se joue au Pirouette Horsecenter à Bergschenhoek les 16 et 17 avril 2027, deux soirées uniquement. Dîner, spectacle et afterparty. Choisissez votre soirée et réservez vos places.',
     'meta.ogtitle': 'Billets · Meraki Inspirations · 16 et 17 avril 2027',
-    'meta.ogdesc': 'Deux soirées uniquement au Pirouette Horsecenter, Bergschenhoek. Dîner, spectacle et afterparty. Billets dès €242 TVA incluse.',
+    'meta.ogdesc': 'Deux soirées uniquement au Pirouette Horsecenter, Bergschenhoek. Dîner, spectacle et afterparty. Billets dès €200 hors TVA (€242 TVA incluse).',
     /* topbar */
     'top.tag': '16 &amp; 17 avr. 2027 · Bergschenhoek',
     'top.tickets': 'Billets',
@@ -20,8 +20,9 @@ window.MERAKI_I18N = {
     'hero.pres': 'The Meraki Horse Show présente',
     'hero.meta': 'Deux soirées uniquement · 16 &amp; 17 avril 2027 · Pirouette Horsecenter, Bosweg 12, Bergschenhoek',
     'hero.from': 'Dès',
-    'price.from': '€242',
-    'price.vat': 'TVA incluse',
+    'price.from': '€200',
+    'price.vat': 'hors TVA',
+    'price.fromincl': '€242 TVA incluse',
     'hero.credits': 'Noté 4,8 par les spectateurs · un spectacle équestre profondément immersif',
     'cta.get': 'Réservez vos billets',
     /* marquee */
@@ -34,14 +35,14 @@ window.MERAKI_I18N = {
     'tiers.price': 'Prix',
     'tiers.table6': 'Table pour 6',
     'tiers.chef.seat': 'Table privée pour six personnes',
-    'tiers.chef.pr': '€1&nbsp;452',
-    'tiers.chef.vat': 'par table, TVA incluse',
-    'tiers.chef.ex': '€1&nbsp;200 hors TVA',
+    'tiers.chef.pr': '€1&nbsp;200',
+    'tiers.chef.vat': 'par table, hors TVA',
+    'tiers.chef.ex': '€1&nbsp;452 TVA incluse',
     'tiers.choose_chef': 'Choisir la Chef’s Table',
     'tiers.vip.seat': 'Table de dîner partagée',
-    'tiers.vip.pr': '€242',
-    'tiers.vip.vat': 'par personne, TVA incluse',
-    'tiers.vip.ex': '€200 hors TVA',
+    'tiers.vip.pr': '€200',
+    'tiers.vip.vat': 'par personne, hors TVA',
+    'tiers.vip.ex': '€242 TVA incluse',
     'tiers.choose_vip': 'Choisir le VIP Seat',
     'tiers.parking': 'Les informations sur le parking suivront bientôt.',
     /* evening timeline */
@@ -95,16 +96,16 @@ window.MERAKI_I18N = {
     /* lightbox */
     'lb.close': 'Fermer',
     /* buybar */
-    'buybar.from': 'Dès €242 TVA incluse',
-    'buybar.sub': '16 &amp; 17 avr. 2027 · Pirouette Horsecenter',
+    'buybar.from': 'Dès €200 hors TVA',
+    'buybar.sub': '€242 TVA incluse · 16 &amp; 17 avr. 2027',
     'buybar.get': 'Billets'
   },
   nl: {
     /* meta */
     'meta.title': 'Tickets · Meraki Inspirations · 16 en 17 april 2027, Pirouette Horsecenter',
-    'meta.desc': 'Tickets vanaf €242 incl. btw. Meraki Inspirations speelt in Pirouette Horsecenter in Bergschenhoek op 16 en 17 april 2027, slechts twee avonden. Diner, show en afterparty. Kies je avond en reserveer je plaatsen.',
+    'meta.desc': 'Tickets vanaf €200 excl. btw (€242 incl. btw). Meraki Inspirations speelt in Pirouette Horsecenter in Bergschenhoek op 16 en 17 april 2027, slechts twee avonden. Diner, show en afterparty. Kies je avond en reserveer je plaatsen.',
     'meta.ogtitle': 'Tickets · Meraki Inspirations · 16 en 17 april 2027',
-    'meta.ogdesc': 'Slechts twee avonden in Pirouette Horsecenter, Bergschenhoek. Diner, show en afterparty. Tickets vanaf €242 incl. btw.',
+    'meta.ogdesc': 'Slechts twee avonden in Pirouette Horsecenter, Bergschenhoek. Diner, show en afterparty. Tickets vanaf €200 excl. btw (€242 incl. btw).',
     /* topbar */
     'top.tag': '16 &amp; 17 apr 2027 · Bergschenhoek',
     'top.tickets': 'Tickets',
@@ -112,8 +113,9 @@ window.MERAKI_I18N = {
     'hero.pres': 'The Meraki Horse Show presenteert',
     'hero.meta': 'Slechts twee avonden · 16 &amp; 17 april 2027 · Pirouette Horsecenter, Bosweg 12, Bergschenhoek',
     'hero.from': 'Vanaf',
-    'price.from': '€242',
-    'price.vat': 'incl. btw',
+    'price.from': '€200',
+    'price.vat': 'excl. btw',
+    'price.fromincl': '€242 incl. btw',
     'hero.credits': '4,8 beoordeeld door gasten · een diep meeslepend theatraal paardenspektakel',
     'cta.get': 'Reserveer je tickets',
     /* marquee */
@@ -126,14 +128,14 @@ window.MERAKI_I18N = {
     'tiers.price': 'Prijs',
     'tiers.table6': 'Tafel voor 6',
     'tiers.chef.seat': 'Privétafel voor zes personen',
-    'tiers.chef.pr': '€1.452',
-    'tiers.chef.vat': 'per tafel, incl. btw',
-    'tiers.chef.ex': '€1.200 excl. btw',
+    'tiers.chef.pr': '€1.200',
+    'tiers.chef.vat': 'per tafel, excl. btw',
+    'tiers.chef.ex': '€1.452 incl. btw',
     'tiers.choose_chef': 'Kies Chef’s Table',
     'tiers.vip.seat': 'Gedeelde dinertafel',
-    'tiers.vip.pr': '€242',
-    'tiers.vip.vat': 'per persoon, incl. btw',
-    'tiers.vip.ex': '€200 excl. btw',
+    'tiers.vip.pr': '€200',
+    'tiers.vip.vat': 'per persoon, excl. btw',
+    'tiers.vip.ex': '€242 incl. btw',
     'tiers.choose_vip': 'Kies VIP Seat',
     'tiers.parking': 'Parkeerinformatie volgt binnenkort.',
     /* evening timeline */
@@ -187,8 +189,8 @@ window.MERAKI_I18N = {
     /* lightbox */
     'lb.close': 'Sluiten',
     /* buybar */
-    'buybar.from': 'Vanaf €242 incl. btw',
-    'buybar.sub': '16 &amp; 17 apr 2027 · Pirouette Horsecenter',
+    'buybar.from': 'Vanaf €200 excl. btw',
+    'buybar.sub': '€242 incl. btw · 16 &amp; 17 apr 2027',
     'buybar.get': 'Tickets'
   }
 };
