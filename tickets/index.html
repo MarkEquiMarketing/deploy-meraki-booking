@@ -40,7 +40,7 @@ window.MERAKI_LANG = function () {
   return 'en';
 };
 </script>
-<script src="/assets/i18n.tickets.js?v=10"></script>
+<script src="/assets/i18n.tickets.js?v=11"></script>
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <meta property="og:title" data-i18n-meta="meta.ogtitle" content="Tickets · Meraki Inspirations · 16 and 17 April 2027">
 <meta property="og:description" data-i18n-meta="meta.ogdesc" content="Two nights only at Pirouette Horsecenter, Bergschenhoek. Dinner, show and afterparty. Tickets from €200 excl. VAT (€242 incl. VAT).">
@@ -68,7 +68,7 @@ window.MERAKI_LANG = function () {
 .dates-card.is-sold .badge{color:var(--danger);border-color:rgba(242,85,90,.42);background:rgba(242,85,90,.1)}
 .dates-card .ask{font-family:var(--head);font-weight:600;font-size:.78rem;letter-spacing:.04em;color:var(--accent);margin:-.35rem 0 .55rem}
 .dates-card.is-open{border-color:var(--accent-line)}
-a.dates-card.is-half:hover{border-color:var(--accent-line);background:var(--accent-soft)}
+a.dates-card.is-option:hover{border-color:var(--accent-line);background:var(--accent-soft)}
 a.dates-card.is-open:hover{border-color:var(--accent);background:var(--accent-soft);box-shadow:var(--glow)}
 @media(max-width:700px){.dates-list{grid-template-columns:repeat(2,minmax(0,1fr))}.dates-card .date{font-size:1.35rem;letter-spacing:0}}
 </style>
@@ -130,15 +130,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span class="cmp-float f-c" aria-hidden="true"><img src="/preregistration/assets/liberty.jpg" alt=""></span>
   <span class="cmp-float f-d" aria-hidden="true"><img src="/preregistration/assets/fire.jpg" alt=""></span>
   <div class="wrap">
-    <!-- ALL FOUR NIGHTS. The business nights are the client's facts (30 Dec 2026): Wednesday 14 April is
-         sold out to one company, Thursday 15 April (business night) is half sold. Change a badge the day it stops being true.
-         Companies book the 15th by email at info@meraki.show, the client's public address (Mark, 30 Dec 2026). -->
+    <!-- ALL FOUR NIGHTS. The business nights are the client's facts (corrected 30 Dec 2026): a company holds an
+         option on Wednesday 14 April, Thursday 15 April (business night) is sold out. Change a badge the day it stops being true.
+         Companies ask about the 14th by email at info@meraki.show, the client's public address (Mark, 30 Dec 2026). -->
     <div class="dates rv">
       <p class="eyebrow" data-i18n="dates.eyebrow">Two nights for business, two for everyone</p>
-      <p class="dates-sub" data-i18n="dates.sub">Wednesday is booked by one company and Thursday is the business night. Friday and Saturday are open to everyone.</p>
+      <p class="dates-sub" data-i18n="dates.sub">A company holds an option on Wednesday and the business night on Thursday is sold out. Friday and Saturday are open to everyone.</p>
       <ol class="dates-list">
-        <li><div class="dates-card is-sold"><span class="day" data-i18n="dates.d14.day">Wednesday</span><span class="date" data-i18n="dates.d14.date">14 April</span><span class="who" data-i18n="dates.d14.who">Private night</span><span class="badge" data-i18n="dates.sold">Sold out</span></div></li>
-        <li><a class="dates-card is-half" href="mailto:info@meraki.show?subject=Business%20night%2015%20April%202027"><span class="day" data-i18n="dates.d15.day">Thursday</span><span class="date" data-i18n="dates.d15.date">15 April</span><span class="who" data-i18n="dates.d15.who">Business night</span><span class="ask" data-i18n="dates.d15.ask">Book for your company</span><span class="badge ember" data-i18n="dates.half">Half sold out</span></a></li>
+        <li><a class="dates-card is-option" href="mailto:info@meraki.show?subject=Private%20night%2014%20April%202027"><span class="day" data-i18n="dates.d14.day">Wednesday</span><span class="date" data-i18n="dates.d14.date">14 April</span><span class="who" data-i18n="dates.d14.who">Private night</span><span class="ask" data-i18n="dates.d14.ask">Book for your company</span><span class="badge ember" data-i18n="dates.option">In option</span></a></li>
+        <li><div class="dates-card is-sold"><span class="day" data-i18n="dates.d15.day">Thursday</span><span class="date" data-i18n="dates.d15.date">15 April</span><span class="who" data-i18n="dates.d15.who">Business night</span><span class="badge" data-i18n="dates.sold">Sold out</span></div></li>
         <li><a class="dates-card is-open" href="#tickets"><span class="day" data-i18n="dates.d16.day">Friday</span><span class="date" data-i18n="dates.d16.date">16 April</span><span class="who" data-i18n="dates.open">Open to everyone</span><span class="badge solid" data-i18n="dates.onsale">On sale</span></a></li>
         <li><a class="dates-card is-open" href="#tickets"><span class="day" data-i18n="dates.d17.day">Saturday</span><span class="date" data-i18n="dates.d17.date">17 April</span><span class="who" data-i18n="dates.open">Open to everyone</span><span class="badge solid" data-i18n="dates.onsale">On sale</span></a></li>
       </ol>
