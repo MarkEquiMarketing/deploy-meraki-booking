@@ -1,7 +1,8 @@
 /* Meraki Inspirations — /tickets translations (FR + NL).
    English is the base and lives in the HTML; these dictionaries override [data-i18n] keys.
    Values are set as innerHTML (so &amp; and inline tags are kept).
-   Edition: Pirouette Horsecenter, Bergschenhoek, Friday 16 and Saturday 17 April 2027.
+   Edition: Pirouette Horsecenter, Bergschenhoek, Friday 16 and Saturday 17 April 2027 (public), plus
+   Wednesday 14 (one company, sold out) and Thursday 15 April (business night, half sold) on the date strip.
    Prices: excl. VAT shown big, incl. VAT on the line below (client's wish, 25 Dec 2026): €200 / €242
    per person, €1.200 / €1.452 per table of six.
    Humanized, no dashes as punctuation. Proper nouns kept: Meraki Inspirations, Pirouette
@@ -34,6 +35,17 @@ window.MERAKI_I18N = {
     'tiers.seat': 'Votre place',
     'tiers.price': 'Prix',
     'tiers.table6': 'Table pour 6',
+    /* all four nights, above the prices */
+    'dates.eyebrow': 'Deux soirées pour les entreprises, deux pour tous',
+    'dates.sub': 'Le mercredi est réservé par une entreprise et le jeudi est la soirée entreprises. Le vendredi et le samedi sont ouverts à tous.',
+    'dates.d14.day': 'Mercredi', 'dates.d14.date': '14 avril', 'dates.d14.who': 'Soirée privée',
+    'dates.d15.day': 'Jeudi', 'dates.d15.date': '15 avril', 'dates.d15.who': 'Soirée entreprises',
+    'dates.d16.day': 'Vendredi', 'dates.d16.date': '16 avril',
+    'dates.d17.day': 'Samedi', 'dates.d17.date': '17 avril',
+    'dates.open': 'Ouvert à tous',
+    'dates.sold': 'Complet',
+    'dates.half': 'À moitié complet',
+    'dates.onsale': 'En vente',
     'tiers.chef.seat': 'Table privée pour six personnes',
     'tiers.chef.pr': '€1&nbsp;200',
     'tiers.chef.vat': 'par table, hors TVA',
@@ -127,6 +139,17 @@ window.MERAKI_I18N = {
     'tiers.seat': 'Je plaats',
     'tiers.price': 'Prijs',
     'tiers.table6': 'Tafel voor 6',
+    /* all four nights, above the prices */
+    'dates.eyebrow': 'Twee avonden voor bedrijven, twee voor iedereen',
+    'dates.sub': 'Woensdag is geboekt door één bedrijf en donderdag is de zakelijke avond. Vrijdag en zaterdag zijn voor iedereen.',
+    'dates.d14.day': 'Woensdag', 'dates.d14.date': '14 april', 'dates.d14.who': 'Besloten avond',
+    'dates.d15.day': 'Donderdag', 'dates.d15.date': '15 april', 'dates.d15.who': 'Zakelijke avond',
+    'dates.d16.day': 'Vrijdag', 'dates.d16.date': '16 april',
+    'dates.d17.day': 'Zaterdag', 'dates.d17.date': '17 april',
+    'dates.open': 'Voor iedereen',
+    'dates.sold': 'Uitverkocht',
+    'dates.half': 'Half uitverkocht',
+    'dates.onsale': 'In de verkoop',
     'tiers.chef.seat': 'Privétafel voor zes personen',
     'tiers.chef.pr': '€1.200',
     'tiers.chef.vat': 'per tafel, excl. btw',
